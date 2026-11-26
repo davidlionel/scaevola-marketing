@@ -1,0 +1,14 @@
+channel,hard_max,shown_before_cut,source,checked
+linkedin-post,3000,210,LinkedIn help (hard limit); shown-before-more is approximate and varies by device,2026-11-26
+linkedin-comment,1250,,LinkedIn help,2026-11-26
+x-post,280,,X standard accounts; paid accounts allow longer posts,2026-11-26
+email-subject,,50,No hard limit; about 40 to 60 characters show on most phones,2026-11-26
+email-preheader,,90,No hard limit; shown length varies by mail app,2026-11-26
+google-rsa-headline,30,,Google Ads responsive search ads,2026-11-26
+google-rsa-description,90,,Google Ads responsive search ads,2026-11-26
+meta-primary-text,,125,Meta ads: about 125 characters show before 'more',2026-11-26
+meta-headline,,40,Meta ads: about 40 characters show,2026-11-26
+linkedin-ad-intro,600,150,LinkedIn single image ads: about 150 show before 'more',2026-11-26
+linkedin-ad-headline,200,70,LinkedIn single image ads,2026-11-26
+meta-description,,155,Search results show roughly 150 to 160 characters; not a hard limit,2026-11-26
+title-tag,,60,Search results show roughly 50 to 60 characters; not a hard limit,2026-11-26
