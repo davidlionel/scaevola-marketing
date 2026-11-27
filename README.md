@@ -1,5 +1,7 @@
 # Scaevola Marketing
 
+![Scaevola Marketing: Which marketing brings you buyers? A team finds out, and drafts more of it. You publish.](media/scaevola-marketing.gif)
+
 **You know who you help. Scaevola Marketing helps them find you, and learns what makes them act.**
 
 Your marketing team in Claude. It learns how your buyers think and talk, sharpens your message in their words, drafts the content, posts, email and ads that reach them, and measures which of it turns into leads and revenue. It drafts; you decide and publish. Nothing is published, sent or spent without you.
