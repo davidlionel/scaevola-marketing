@@ -2,7 +2,7 @@
 
 Last updated: [YYYY-MM-DD]
 
-This repository is [Owner's first name]'s marketing team, set up with Scaevola Marketing [version]. It markets [Owner's first name]'s own businesses and, if they take them on, clients' businesses. Agents draft. [Owner's first name] decides.
+This repository is [Owner's first name]'s marketing team, set up with Scaevola Marketing [version] (files from commit [source commit]). It markets [Owner's first name]'s own businesses and, if they take them on, clients' businesses. Agents draft. [Owner's first name] decides.
 
 **Mode:** [on its own / bolted on to Scaevola, team repository: name]. See [team/operating-modes.md](team/operating-modes.md).
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 (2026-11-26)
+- Updates no longer depend on release tags. Setup records the exact version of the files it installed from (the source commit) in your CLAUDE.md, and updates compare against it, so your own edits are always told apart from what a release changed.
+- Setups before 1.0.2 still work: the update uses the release tag if there is one, and otherwise shows both copies and asks.
+- Files that changed: PROMPT.md, marketing/CLAUDE.md, VERSION, CHANGELOG.md.
+
 ## 1.0.1 (2026-11-26)
 - Community links now point to the one Scaevola community room, in its Marketing category (README.md). Scaevola Marketing keeps its own Discussions off.
 
