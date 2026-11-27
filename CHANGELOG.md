@@ -1,7 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-11-26)
+- Community links now point to the one Scaevola community room, in its Marketing category (README.md). Scaevola Marketing keeps its own Discussions off.
+
 ## 1.0.0 (2026-11-26)
-First release. Built with Scaevola, and released early on purpose: it improves in the open, with every release. Share what you made in Discussions.
+First release. Built with Scaevola, and released early on purpose: it improves in the open, with every release. Share what you made in the Scaevola community.
 - Ten assistants: marketing manager, strategist, researcher, content, SEO and AEO, social, lifecycle, paid, analytics and reviewer.
 - Your own method: buyer lens, strategy, evidence rules and house rules, with starters to replace.
 - Runs on its own or bolted on to Scaevola 1.0.0 or later, reporting to the CMO seat (or to you, if there's no CMO seat).

@@ -8,7 +8,7 @@ Free and open, and every file lives in your own GitHub. **To start, you need a p
 
 **Start here:** [PROMPT.md](PROMPT.md) is the installer. Copy it into a new Claude chat and answer one question at a time. It copies the team's files from [marketing/](marketing/) into a private repository in your own GitHub and sets them up for your business.
 
-**Built with Scaevola.** This is the marketing team that reports to the CMO seat of the Scaevola executive team we run our own business on, with our details taken out. It's out in the open early on purpose, because marketing and AI move too fast to wait for perfect. Use it, push it, improve it, and share what you made in [Discussions](https://github.com/davidlionel/scaevola-marketing/discussions). Every release makes it better for everyone.
+**Built with Scaevola.** This is the marketing team that reports to the CMO seat of the Scaevola executive team we run our own business on, with our details taken out. It's out in the open early on purpose, because marketing and AI move too fast to wait for perfect. Use it, push it, improve it, and share what you made in the [Scaevola community](https://github.com/davidlionel/scaevola/discussions), one room for the whole executive team and every team that reports to it. Every release makes it better for everyone.
 
 ## Run it on its own, under Scaevola, or next to Scaevola Sales
 - **On its own:** you're the decider, and the marketing team reports to you.
@@ -63,7 +63,7 @@ If a step gets too technical, your setup is complex, or you hit any other blocke
 To update, paste [PROMPT.md](PROMPT.md) into Claude Code with your marketing repository open; it shows you each change first. Your method, business packs, lessons and decisions are never overwritten, and nothing changes until you say yes. Your weekly review tells you when there's a new version. What's new is in [CHANGELOG.md](CHANGELOG.md).
 
 ## Support
-- **Setups and ideas:** share them in [Discussions](https://github.com/davidlionel/scaevola-marketing/discussions).
+- **Setups and ideas:** share them in the [Scaevola community](https://github.com/davidlionel/scaevola/discussions), in the Marketing category.
 - **Bugs:** [open an issue](https://github.com/davidlionel/scaevola-marketing/issues). Answers are public, so the next person finds them too.
 - **Setup or marketing help:** [simplicitygtm.com](https://simplicitygtm.com) or [david@simplicitygtm.com](mailto:david@simplicitygtm.com?subject=Scaevola%20Marketing%20setup).
 
